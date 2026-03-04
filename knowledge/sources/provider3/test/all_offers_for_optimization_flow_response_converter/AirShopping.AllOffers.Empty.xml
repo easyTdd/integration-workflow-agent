@@ -1,0 +1,12 @@
+﻿<ns4:IATA_AirShoppingRS xmlns="http://www.iata.org/IATA/2015/EASD/00/IATA_OffersAndOrdersCommonTypes" xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://www.iata.org/IATA/2015/EASD/00/AMA_AugmentationPoint" xmlns:ns4="http://www.iata.org/IATA/2015/EASD/00/IATA_OffersAndOrdersMessage">
+	<ns4:Error>
+		<Code>367</Code>
+		<DescText>NO ACTIVE ITINERARY IN THE AIRLINE PROFILE</DescText>
+		<LangCode>EN</LangCode>
+		<TypeCode>E</TypeCode>
+	</ns4:Error>
+	<ns4:PayloadAttributes>
+		<CorrelationID>1N#0R0RX3KZV0VIOTKXV74GIC0</CorrelationID>
+		<VersionNumber>21.3</VersionNumber>
+	</ns4:PayloadAttributes>
+</ns4:IATA_AirShoppingRS>

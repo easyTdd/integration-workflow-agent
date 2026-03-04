@@ -1,0 +1,43 @@
+general:
+  target_project_relative_path: "Copilot.Sources.Provider3\\Copilot.Sources.Provider3.csproj"
+  target_project_unit_tests_relative_path: "Copilot.Sources.Provider3.UnitTest\\Copilot.Sources.Provider3.UnitTest.csproj"
+  source:
+    name: Provider3
+    ndc_contract_version: "24.1"
+    ndc_version: "21.3"
+    with_youth_optimization: false
+    specifics: "one offer item for all passenger types and journeys"    
+    contract_project_path: "C:\\Users\\User\\Documents\\Repositories\\Copilot.Sources.Ndc.Contracts\\Copilot.Sources.Ndc.Contracts\\Copilot.Sources.Ndc.Contracts.csproj"
+all_offers_for_optimization_flow_response_converter:
+  knowledge:
+    response_root_type: "IATA_AirShoppingRS"
+    response_root_type_namespace: "Copilot.Sources.Ndc.Contracts.v24._1.Models.AirShoppingResponse"
+    one_way_response_example: "sources/provider3/examples/air_shopping_one_way_response.xml"
+    round_trip_response_example: "sources/provider3/examples/air_shopping_round_trip_response.xml"
+all_offers_for_optimization_flow:
+  knowledge:
+    api_client_response_type: "IATA_AirShoppingRS"
+    api_client_request_type: "IATA_AirShoppingRQ"
+    api_client_response_type_namespace: "Copilot.Sources.Ndc.Contracts.v24._1.Models.AirShoppingResponse"
+    api_client_request_type_namespace: "Copilot.Sources.Ndc.Contracts.v24._1.Models.AirShoppingRequest"
+    one_way_request_example: "sources/provider3/examples/air_shopping_one_way_request.xml"
+    round_trip_request_example: "sources/provider3/examples/air_shopping_round_trip_request.xml"
+    remarks: | 
+      - PayloadAttributes attribute must be created by the AirShoppingRequestConverter. 
+        It must be something like this:
+        new IATA_PayloadStandardAttributesType()
+        {
+          CorrelationId = parameter
+            .TransactionDetails
+            .SearchId
+            .ToString(),
+          VersionNumber = 21.3M
+        };
+      - Use `IResolver<Copilot.Sources.Provider3.Services.Common.Models.CabinTypeCodeRaw, string>` to resolve code type code from CabinType enum.
+        Implementation `Copilot.Sources.Provider3.Services.Common.CabinTypeCodeResolver`.
+offer_details_for_optimization_flow:
+  knowledge:    
+    api_client_response_type: "IATA_OfferPriceRQ"
+    api_client_request_type: "IATA_OfferPriceRS"
+    api_client_response_type_namespace: "Copilot.Sources.Ndc.Contracts.v24._1.Models.OfferPriceRequest"
+    api_client_request_type_namespace: "Copilot.Sources.Provider3.Models"

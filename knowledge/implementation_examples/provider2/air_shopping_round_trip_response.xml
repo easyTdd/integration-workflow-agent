@@ -1,0 +1,1682 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns2:IATA_AirShoppingRS xmlns="http://www.iata.org/IATA/2015/EASD/00/IATA_OffersAndOrdersCommonTypes" xmlns:ns2="http://www.iata.org/IATA/2015/EASD/00/IATA_OffersAndOrdersMessage">
+	<ns2:Response xmlns:ns0="http://www.iata.org/IATA/2015/EASD/00/IATA_OffersAndOrdersCommonTypes" xmlns:ns3="http://www.w3.org/2000/09/xmldsig#">
+		<DataLists>
+			<BaggageAllowanceList>
+				<BaggageAllowance>
+					<ApplicablePartyText>Party</ApplicablePartyText>
+					<BaggageAllowanceID>FBA1</BaggageAllowanceID>
+					<TypeCode>Checked</TypeCode>
+					<WeightAllowance>
+						<MaximumWeightMeasure>30</MaximumWeightMeasure>
+						<TotalMaximumWeightMeasure>30</TotalMaximumWeightMeasure>
+						<WeightUnitOfMeasurement>KGM</WeightUnitOfMeasurement>
+					</WeightAllowance>
+				</BaggageAllowance>
+			</BaggageAllowanceList>
+			<DatedMarketingSegmentList>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-01T23:55:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_4</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_4</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-01T16:55:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>1998</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-02T06:10:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_5</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_5</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-02T02:15:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>338</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-01T13:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_8</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_8</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-01T06:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>1930</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-01T20:55:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_9</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_9</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-01T17:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>334</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-01T17:15:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_2</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_2</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-01T10:15:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>1982</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-02T01:50:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_3</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_3</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-01T22:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>336</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-02T12:50:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_15</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_15</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-02T08:55:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>332</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-02T16:30:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_19</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_19</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-02T12:35:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>340</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-02T20:55:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_17</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_17</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-02T17:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>334</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-03T06:15:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_20</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_20</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-03T03:55:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>337</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-03T09:20:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_21</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_21</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-03T08:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>1981</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-03T16:10:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_32</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_32</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-03T13:50:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>333</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-03T21:30:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_33</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_33</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-03T20:10:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>1929</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-03T10:20:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_26</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_26</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-03T08:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>339</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-03T16:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_27</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_27</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-03T14:40:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>1997</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-04T00:20:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_36</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_36</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-03T21:55:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>335</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-04T09:20:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_37</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_37</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-04T08:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>1981</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-04T16:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_25</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_25</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-04T14:40:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>1997</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-04T21:30:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Arrival>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedMarketingSegmentId>SEG_M_39</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>SEG_O_39</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-04T20:10:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<MarketingCarrierFlightNumberText>1929</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+			</DatedMarketingSegmentList>
+			<DatedOperatingLegList>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-01T23:55:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>32Q</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A321neo</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_4</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-01T16:55:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>32Q</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-02T06:10:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>32Q</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A321neo</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_5</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-02T02:15:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>32Q</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-01T13:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>73H</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Boeing 737-800 (Winglets)</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_8</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-01T06:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>73H</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-01T20:55:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>32Q</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A321neo</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_9</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-01T17:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>32Q</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-01T17:15:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>32Q</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A321neo</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_2</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-01T10:15:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>32Q</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-02T01:50:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>32Q</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A321neo</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_3</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-01T22:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>32Q</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-02T12:50:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>32B</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A321 (Sharklets)</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_15</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-02T08:55:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>32B</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-02T16:30:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>32B</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A321 (Sharklets)</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_19</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-02T12:35:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>32B</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-02T20:55:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>32Q</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A321neo</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_17</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-02T17:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>32Q</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-03T06:15:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>32Q</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A321neo</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_20</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-03T03:55:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>32Q</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-03T09:20:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>32Q</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A321neo</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_21</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-03T08:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>32Q</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-03T16:10:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>333</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A330-300</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_32</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-03T13:50:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>333</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-03T21:30:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>73H</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Boeing 737-800 (Winglets)</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_33</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-03T20:10:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>73H</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-03T10:20:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>32Q</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A321neo</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_26</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-03T08:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>32Q</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-03T16:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>32Q</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A321neo</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_27</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-03T14:40:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>32Q</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-04T00:20:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>32Q</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A321neo</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_36</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-03T21:55:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>GYD</IATA_LocationCode>
+						<StationName>Heydar Aliyev Intl</StationName>
+						<TerminalName>1</TerminalName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>32Q</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-04T09:20:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>32Q</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A321neo</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_37</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-04T08:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>32Q</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-04T16:00:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>32Q</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Airbus A321neo</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_25</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-04T14:40:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>32Q</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2025-12-04T21:30:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>LGW</IATA_LocationCode>
+						<StationName>Gatwick</StationName>
+						<TerminalName>S</TerminalName>
+					</Arrival>
+					<CarrierAircraftType>
+						<CarrierAircraftTypeCode>73H</CarrierAircraftTypeCode>
+						<CarrierAircraftTypeName>Boeing 737-800 (Winglets)</CarrierAircraftTypeName>
+					</CarrierAircraftType>
+					<DatedOperatingLegID>LEG_39</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2025-12-04T20:10:00</AircraftScheduledDateTime>
+						<IATA_LocationCode>IST</IATA_LocationCode>
+						<StationName>Istanbul Airport</StationName>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>73H</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+			</DatedOperatingLegList>
+			<DatedOperatingSegmentList>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_4</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_4</DatedOperatingSegmentId>
+					<Duration>PT4H</Duration>
+					<OperatingCarrierFlightNumberText>1998</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_5</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_5</DatedOperatingSegmentId>
+					<Duration>PT2H55M</Duration>
+					<OperatingCarrierFlightNumberText>338</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_8</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_8</DatedOperatingSegmentId>
+					<Duration>PT4H</Duration>
+					<OperatingCarrierFlightNumberText>1930</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_9</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_9</DatedOperatingSegmentId>
+					<Duration>PT2H55M</Duration>
+					<OperatingCarrierFlightNumberText>334</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_2</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_2</DatedOperatingSegmentId>
+					<Duration>PT4H</Duration>
+					<OperatingCarrierFlightNumberText>1982</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_3</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_3</DatedOperatingSegmentId>
+					<Duration>PT2H50M</Duration>
+					<OperatingCarrierFlightNumberText>336</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_15</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_15</DatedOperatingSegmentId>
+					<Duration>PT2H55M</Duration>
+					<OperatingCarrierFlightNumberText>332</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_19</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_19</DatedOperatingSegmentId>
+					<Duration>PT2H55M</Duration>
+					<OperatingCarrierFlightNumberText>340</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_17</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_17</DatedOperatingSegmentId>
+					<Duration>PT2H55M</Duration>
+					<OperatingCarrierFlightNumberText>334</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_20</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_20</DatedOperatingSegmentId>
+					<Duration>PT3H20M</Duration>
+					<OperatingCarrierFlightNumberText>337</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_21</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_21</DatedOperatingSegmentId>
+					<Duration>PT4H20M</Duration>
+					<OperatingCarrierFlightNumberText>1981</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_32</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_32</DatedOperatingSegmentId>
+					<Duration>PT3H20M</Duration>
+					<OperatingCarrierFlightNumberText>333</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_33</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_33</DatedOperatingSegmentId>
+					<Duration>PT4H20M</Duration>
+					<OperatingCarrierFlightNumberText>1929</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_26</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_26</DatedOperatingSegmentId>
+					<Duration>PT3H20M</Duration>
+					<OperatingCarrierFlightNumberText>339</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_27</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_27</DatedOperatingSegmentId>
+					<Duration>PT4H20M</Duration>
+					<OperatingCarrierFlightNumberText>1997</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_36</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_36</DatedOperatingSegmentId>
+					<Duration>PT3H25M</Duration>
+					<OperatingCarrierFlightNumberText>335</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_37</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_37</DatedOperatingSegmentId>
+					<Duration>PT4H20M</Duration>
+					<OperatingCarrierFlightNumberText>1981</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_25</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_25</DatedOperatingSegmentId>
+					<Duration>PT4H20M</Duration>
+					<OperatingCarrierFlightNumberText>1997</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P2</CarrierDesigCode>
+					<CarrierName>Turkish Airlines</CarrierName>
+					<DatedOperatingLegRefID>LEG_39</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>SEG_O_39</DatedOperatingSegmentId>
+					<Duration>PT4H20M</Duration>
+					<OperatingCarrierFlightNumberText>1929</OperatingCarrierFlightNumberText>
+				</DatedOperatingSegment>
+			</DatedOperatingSegmentList>
+			<OriginDestList>
+				<OriginDest>
+					<DestCode>GYD</DestCode>
+					<OriginCode>LGW</OriginCode>
+					<OriginDestID>LGWGYD0</OriginDestID>
+					<PaxJourneyRefID>PJ_0_F_2</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_0_F_4</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_0_F_1</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_0_F_0</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_0_F_5</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_0_F_7</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_0_F_9</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_0_F_3</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_0_F_6</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_0_F_8</PaxJourneyRefID>
+				</OriginDest>
+				<OriginDest>
+					<DestCode>LGW</DestCode>
+					<OriginCode>GYD</OriginCode>
+					<OriginDestID>GYDLGW1</OriginDestID>
+					<PaxJourneyRefID>PJ_1_F_0</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_1_F_6</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_1_F_3</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_1_F_8</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_1_F_1</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_1_F_5</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_1_F_4</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_1_F_2</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_1_F_7</PaxJourneyRefID>
+					<PaxJourneyRefID>PJ_1_F_9</PaxJourneyRefID>
+				</OriginDest>
+			</OriginDestList>
+			<PaxJourneyList>
+				<PaxJourney>
+					<Duration>PT9H15M</Duration>
+					<PaxJourneyID>PJ_0_F_2</PaxJourneyID>
+					<PaxSegmentRefID>SEG_4</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_5</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT10H55M</Duration>
+					<PaxJourneyID>PJ_0_F_4</PaxJourneyID>
+					<PaxSegmentRefID>SEG_8</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_9</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT11H35M</Duration>
+					<PaxJourneyID>PJ_0_F_1</PaxJourneyID>
+					<PaxSegmentRefID>SEG_2</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_3</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT15H50M</Duration>
+					<PaxJourneyID>PJ_0_F_0</PaxJourneyID>
+					<PaxSegmentRefID>SEG_8</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_3</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT15H55M</Duration>
+					<PaxJourneyID>PJ_0_F_5</PaxJourneyID>
+					<PaxSegmentRefID>SEG_2</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_5</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT15H55M</Duration>
+					<PaxJourneyID>PJ_0_F_7</PaxJourneyID>
+					<PaxSegmentRefID>SEG_4</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_15</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT19H35M</Duration>
+					<PaxJourneyID>PJ_0_F_9</PaxJourneyID>
+					<PaxSegmentRefID>SEG_4</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_19</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT20H10M</Duration>
+					<PaxJourneyID>PJ_0_F_3</PaxJourneyID>
+					<PaxSegmentRefID>SEG_8</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_5</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT22H35M</Duration>
+					<PaxJourneyID>PJ_0_F_6</PaxJourneyID>
+					<PaxSegmentRefID>SEG_2</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_15</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT24H</Duration>
+					<PaxJourneyID>PJ_0_F_8</PaxJourneyID>
+					<PaxSegmentRefID>SEG_4</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_17</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT9H25M</Duration>
+					<PaxJourneyID>PJ_1_F_0</PaxJourneyID>
+					<PaxSegmentRefID>SEG_20</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_21</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT11H40M</Duration>
+					<PaxJourneyID>PJ_1_F_6</PaxJourneyID>
+					<PaxSegmentRefID>SEG_32</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_33</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT12H</Duration>
+					<PaxJourneyID>PJ_1_F_3</PaxJourneyID>
+					<PaxSegmentRefID>SEG_26</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_27</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT15H25M</Duration>
+					<PaxJourneyID>PJ_1_F_8</PaxJourneyID>
+					<PaxSegmentRefID>SEG_36</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_37</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT16H5M</Duration>
+					<PaxJourneyID>PJ_1_F_1</PaxJourneyID>
+					<PaxSegmentRefID>SEG_20</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_27</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT17H30M</Duration>
+					<PaxJourneyID>PJ_1_F_5</PaxJourneyID>
+					<PaxSegmentRefID>SEG_26</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_33</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT21H35M</Duration>
+					<PaxJourneyID>PJ_1_F_4</PaxJourneyID>
+					<PaxSegmentRefID>SEG_20</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_33</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT22H5M</Duration>
+					<PaxJourneyID>PJ_1_F_2</PaxJourneyID>
+					<PaxSegmentRefID>SEG_36</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_25</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT23H30M</Duration>
+					<PaxJourneyID>PJ_1_F_7</PaxJourneyID>
+					<PaxSegmentRefID>SEG_32</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_37</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT27H35M</Duration>
+					<PaxJourneyID>PJ_1_F_9</PaxJourneyID>
+					<PaxSegmentRefID>SEG_36</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG_39</PaxSegmentRefID>
+				</PaxJourney>
+			</PaxJourneyList>
+			<PaxList>
+				<Pax>
+					<PaxID>PAX_1</PaxID>
+					<PTC>ADT</PTC>
+				</Pax>
+				<Pax>
+					<PaxID>PAX_2</PaxID>
+					<PTC>ADT</PTC>
+				</Pax>
+			</PaxList>
+			<PaxSegmentList>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_4</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_4</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_5</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_5</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_8</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_8</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_9</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_9</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_2</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_2</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_3</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_3</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_15</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_15</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_19</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_19</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_17</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_17</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_20</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_20</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_21</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_21</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_32</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_32</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_33</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_33</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_26</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_26</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_27</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_27</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_36</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_36</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_37</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_37</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_25</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_25</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>SEG_M_39</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG_39</PaxSegmentID>
+				</PaxSegment>
+			</PaxSegmentList>
+			<PenaltyList>
+				<Penalty>
+					<DescText>Maximum penalty fee for entire ticket</DescText>
+					<PenaltyID>PN_2</PenaltyID>
+					<Price>
+						<TotalAmount CurCode="SEK">0</TotalAmount>
+					</Price>
+					<TypeCode>Cancellation</TypeCode>
+				</Penalty>
+				<Penalty>
+					<DescText>Maximum penalty fee for entire ticket</DescText>
+					<PenaltyID>PN_1</PenaltyID>
+					<Price>
+						<TotalAmount CurCode="SEK">0</TotalAmount>
+					</Price>
+					<TypeCode>Change</TypeCode>
+				</Penalty>
+			</PenaltyList>
+			<PriceClassList>
+				<PriceClass>
+					<CabinType>
+						<CabinTypeCode>3</CabinTypeCode>
+						<CabinTypeName>ECONOMY</CabinTypeName>
+					</CabinType>
+					<Code>FX</Code>
+					<FareBasisCode>HLXN2XEX</FareBasisCode>
+					<Name>Flexible</Name>
+					<PriceClassID>PC_1</PriceClassID>
+				</PriceClass>
+			</PriceClassList>
+			<ServiceDefinitionList>
+				<ServiceDefinition>
+					<Desc>
+						<DescText>ONLINE MESSAGE RIGHT</DescText>
+					</Desc>
+					<Name>ONLINE MESSAGE RIGHT</Name>
+					<OwnerCode>P2</OwnerCode>
+					<RFISC>CNR</RFISC>
+					<ServiceDefinitionID>SRV7</ServiceDefinitionID>
+				</ServiceDefinition>
+				<ServiceDefinition>
+					<Desc>
+						<DescText>REFUNDABLE TICKET</DescText>
+					</Desc>
+					<Name>REFUNDABLE TICKET</Name>
+					<OwnerCode>P2</OwnerCode>
+					<RFISC>056</RFISC>
+					<ServiceDefinitionID>SRV5</ServiceDefinitionID>
+				</ServiceDefinition>
+				<ServiceDefinition>
+					<Desc>
+						<DescText>CHANGEABLE TICKET</DescText>
+					</Desc>
+					<Name>CHANGEABLE TICKET</Name>
+					<OwnerCode>P2</OwnerCode>
+					<RFISC>059</RFISC>
+					<ServiceDefinitionID>SRV4</ServiceDefinitionID>
+				</ServiceDefinition>
+				<ServiceDefinition>
+					<Desc>
+						<DescText>1 PIECE X 8 KG CABIN BAGGAGE</DescText>
+					</Desc>
+					<Name>1 PIECE X 8 KG CABIN BAGGAGE</Name>
+					<OwnerCode>P2</OwnerCode>
+					<RFISC>09Q</RFISC>
+					<ServiceDefinitionID>SRV1</ServiceDefinitionID>
+				</ServiceDefinition>
+				<ServiceDefinition>
+					<Desc>
+						<DescText>MEAL SERVICE</DescText>
+					</Desc>
+					<Name>MEAL SERVICE</Name>
+					<OwnerCode>P2</OwnerCode>
+					<RFISC>0AK</RFISC>
+					<ServiceDefinitionID>SRV2</ServiceDefinitionID>
+				</ServiceDefinition>
+			</ServiceDefinitionList>
+		</DataLists>
+		<OffersGroup>
+			<CarrierOffers>
+				<Offer>
+					<BaggageAssociations>
+						<BaggageAllowanceRefID>FBA1</BaggageAllowanceRefID>
+						<OfferFlightAssociations>
+							<PaxSegmentReferences>
+								<PaxSegmentRefID>SEG_4</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG_20</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG_5</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG_21</PaxSegmentRefID>
+							</PaxSegmentReferences>
+						</OfferFlightAssociations>
+						<PaxRefID>PAX_2</PaxRefID>
+						<PaxRefID>PAX_1</PaxRefID>
+					</BaggageAssociations>
+					<JourneyOverview>
+						<JourneyPriceClass>
+							<PaxJourneyRefID>PJ_0_F_2</PaxJourneyRefID>
+							<PriceClassRefID>PC_1</PriceClassRefID>
+						</JourneyPriceClass>
+						<JourneyPriceClass>
+							<PaxJourneyRefID>PJ_1_F_0</PaxJourneyRefID>
+							<PriceClassRefID>PC_1</PriceClassRefID>
+						</JourneyPriceClass>
+					</JourneyOverview>
+					<OfferExpirationTimeLimitDateTime>2025-10-14T02:09:54.629Z</OfferExpirationTimeLimitDateTime>
+					<OfferID>FFD1F67667203401EB9ABCAEF9BE19A9C-R0B0F2B1F0</OfferID>
+					<OfferItem>
+						<FareDetail>
+							<FareComponent>
+								<CancelRestrictions>
+									<Fee>
+										<Amount CurCode="SEK">0</Amount>
+									</Fee>
+								</CancelRestrictions>
+								<ChangeRestrictions>
+									<Fee>
+										<Amount CurCode="SEK">0</Amount>
+									</Fee>
+								</ChangeRestrictions>
+								<FareRule>
+									<Remark>
+										<RemarkText>{SeatAvailability=9}</RemarkText>
+									</Remark>
+								</FareRule>
+								<PaxSegmentRefID>SEG_4</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG_5</PaxSegmentRefID>
+								<Price>
+									<EquivAmount CurCode="SEK">5005.00</EquivAmount>
+									<TaxSummary>
+										<TotalTaxAmount CurCode="SEK">2597.00</TotalTaxAmount>
+									</TaxSummary>
+									<TotalAmount CurCode="SEK">7602.00</TotalAmount>
+								</Price>
+								<RBD>
+									<RBD_Code>H,H</RBD_Code>
+								</RBD>
+							</FareComponent>
+							<FareComponent>
+								<CancelRestrictions>
+									<Fee>
+										<Amount CurCode="SEK">0</Amount>
+									</Fee>
+								</CancelRestrictions>
+								<ChangeRestrictions>
+									<Fee>
+										<Amount CurCode="SEK">0</Amount>
+									</Fee>
+								</ChangeRestrictions>
+								<FareRule>
+									<Remark>
+										<RemarkText>{SeatAvailability=9}</RemarkText>
+									</Remark>
+								</FareRule>
+								<PaxSegmentRefID>SEG_20</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG_21</PaxSegmentRefID>
+								<Price>
+									<EquivAmount CurCode="SEK">4877.00</EquivAmount>
+									<TaxSummary>
+										<TotalTaxAmount CurCode="SEK">1562.00</TotalTaxAmount>
+									</TaxSummary>
+									<TotalAmount CurCode="SEK">6439.00</TotalAmount>
+								</Price>
+								<RBD>
+									<RBD_Code>H,H</RBD_Code>
+								</RBD>
+							</FareComponent>
+							<PaxRefID>PAX_1</PaxRefID>
+							<PaxRefID>PAX_2</PaxRefID>
+							<Price>
+								<EquivAmount CurCode="SEK">9882.00</EquivAmount>
+								<TaxSummary>
+									<TotalTaxAmount CurCode="SEK">4159.00</TotalTaxAmount>
+								</TaxSummary>
+								<TotalAmount CurCode="SEK">14041.00</TotalAmount>
+							</Price>
+						</FareDetail>
+						<MandatoryInd>true</MandatoryInd>
+						<OfferItemID>FFD1F67667203401EB9ABCAEF9BE19A9C-R0B0F2B1F0-1</OfferItemID>
+						<Price>
+							<EquivAmount CurCode="SEK">19764.00</EquivAmount>
+							<TaxSummary>
+								<TotalTaxAmount CurCode="SEK">8318.00</TotalTaxAmount>
+							</TaxSummary>
+							<TotalAmount CurCode="SEK">28082.00</TotalAmount>
+						</Price>
+						<Service>
+							<OfferServiceAssociation>
+								<PaxJourneyRef>
+									<PaxJourneyRefID>PJ_1_F_0</PaxJourneyRefID>
+									<PaxJourneyRefID>PJ_0_F_2</PaxJourneyRefID>
+								</PaxJourneyRef>
+							</OfferServiceAssociation>
+							<PaxRefID>PAX_2</PaxRefID>
+							<PaxRefID>PAX_1</PaxRefID>
+							<ServiceID>SVC_1</ServiceID>
+						</Service>
+						<Service>
+							<OfferServiceAssociation>
+								<ServiceDefinitionRef>
+									<OfferFlightAssociations>
+										<PaxJourneyRef>
+											<PaxJourneyRefID>PJ_1_F_0</PaxJourneyRefID>
+											<PaxJourneyRefID>PJ_0_F_2</PaxJourneyRefID>
+										</PaxJourneyRef>
+									</OfferFlightAssociations>
+									<ServiceDefinitionRefID>SRV1</ServiceDefinitionRefID>
+								</ServiceDefinitionRef>
+							</OfferServiceAssociation>
+							<PaxRefID>PAX_2</PaxRefID>
+							<PaxRefID>PAX_1</PaxRefID>
+							<ServiceID>SVC_3</ServiceID>
+						</Service>
+						<Service>
+							<OfferServiceAssociation>
+								<ServiceDefinitionRef>
+									<OfferFlightAssociations>
+										<PaxJourneyRef>
+											<PaxJourneyRefID>PJ_1_F_0</PaxJourneyRefID>
+											<PaxJourneyRefID>PJ_0_F_2</PaxJourneyRefID>
+										</PaxJourneyRef>
+									</OfferFlightAssociations>
+									<ServiceDefinitionRefID>SRV2</ServiceDefinitionRefID>
+								</ServiceDefinitionRef>
+							</OfferServiceAssociation>
+							<PaxRefID>PAX_2</PaxRefID>
+							<PaxRefID>PAX_1</PaxRefID>
+							<ServiceID>SVC_4</ServiceID>
+						</Service>
+						<Service>
+							<OfferServiceAssociation>
+								<ServiceDefinitionRef>
+									<OfferFlightAssociations>
+										<PaxJourneyRef>
+											<PaxJourneyRefID>PJ_1_F_0</PaxJourneyRefID>
+											<PaxJourneyRefID>PJ_0_F_2</PaxJourneyRefID>
+										</PaxJourneyRef>
+									</OfferFlightAssociations>
+									<ServiceDefinitionRefID>SRV4</ServiceDefinitionRefID>
+								</ServiceDefinitionRef>
+							</OfferServiceAssociation>
+							<PaxRefID>PAX_2</PaxRefID>
+							<PaxRefID>PAX_1</PaxRefID>
+							<ServiceID>SVC_5</ServiceID>
+						</Service>
+						<Service>
+							<OfferServiceAssociation>
+								<ServiceDefinitionRef>
+									<OfferFlightAssociations>
+										<PaxJourneyRef>
+											<PaxJourneyRefID>PJ_1_F_0</PaxJourneyRefID>
+											<PaxJourneyRefID>PJ_0_F_2</PaxJourneyRefID>
+										</PaxJourneyRef>
+									</OfferFlightAssociations>
+									<ServiceDefinitionRefID>SRV5</ServiceDefinitionRefID>
+								</ServiceDefinitionRef>
+							</OfferServiceAssociation>
+							<PaxRefID>PAX_2</PaxRefID>
+							<PaxRefID>PAX_1</PaxRefID>
+							<ServiceID>SVC_6</ServiceID>
+						</Service>
+						<Service>
+							<OfferServiceAssociation>
+								<ServiceDefinitionRef>
+									<OfferFlightAssociations>
+										<PaxJourneyRef>
+											<PaxJourneyRefID>PJ_1_F_0</PaxJourneyRefID>
+											<PaxJourneyRefID>PJ_0_F_2</PaxJourneyRefID>
+										</PaxJourneyRef>
+									</OfferFlightAssociations>
+									<ServiceDefinitionRefID>SRV7</ServiceDefinitionRefID>
+								</ServiceDefinitionRef>
+							</OfferServiceAssociation>
+							<PaxRefID>PAX_2</PaxRefID>
+							<PaxRefID>PAX_1</PaxRefID>
+							<ServiceID>SVC_7</ServiceID>
+						</Service>
+					</OfferItem>
+					<OwnerCode>P2</OwnerCode>
+					<PenaltyRefID>PN_2</PenaltyRefID>
+					<PenaltyRefID>PN_1</PenaltyRefID>
+					<PTC_OfferParameters>
+						<PaxRefID>PAX_1</PaxRefID>
+						<PaxRefID>PAX_2</PaxRefID>
+						<PTC_PricedCode>ADT</PTC_PricedCode>
+						<PTC_RequestedCode>ADT</PTC_RequestedCode>
+					</PTC_OfferParameters>
+				</Offer>
+				<Offer>
+					<BaggageAssociations>
+						<BaggageAllowanceRefID>FBA1</BaggageAllowanceRefID>
+						<OfferFlightAssociations>
+							<PaxSegmentReferences>
+								<PaxSegmentRefID>SEG_4</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG_5</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG_32</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG_33</PaxSegmentRefID>
+							</PaxSegmentReferences>
+						</OfferFlightAssociations>
+						<PaxRefID>PAX_2</PaxRefID>
+						<PaxRefID>PAX_1</PaxRefID>
+					</BaggageAssociations>
+					<JourneyOverview>
+						<JourneyPriceClass>
+							<PaxJourneyRefID>PJ_0_F_2</PaxJourneyRefID>
+							<PriceClassRefID>PC_1</PriceClassRefID>
+						</JourneyPriceClass>
+						<JourneyPriceClass>
+							<PaxJourneyRefID>PJ_1_F_6</PaxJourneyRefID>
+							<PriceClassRefID>PC_1</PriceClassRefID>
+						</JourneyPriceClass>
+					</JourneyOverview>
+					<OfferExpirationTimeLimitDateTime>2025-10-14T02:09:54.629Z</OfferExpirationTimeLimitDateTime>
+					<OfferID>FFD1F67667203401EB9ABCAEF9BE19A9C-R0B0F2B1F6</OfferID>
+					<OfferItem>
+						<FareDetail>
+							<FareComponent>
+								<CancelRestrictions>
+									<Fee>
+										<Amount CurCode="SEK">0</Amount>
+									</Fee>
+								</CancelRestrictions>
+								<ChangeRestrictions>
+									<Fee>
+										<Amount CurCode="SEK">0</Amount>
+									</Fee>
+								</ChangeRestrictions>
+								<FareRule>
+									<Remark>
+										<RemarkText>{SeatAvailability=9}</RemarkText>
+									</Remark>
+								</FareRule>
+								<PaxSegmentRefID>SEG_4</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG_5</PaxSegmentRefID>
+								<Price>
+									<EquivAmount CurCode="SEK">5005.00</EquivAmount>
+									<TaxSummary>
+										<TotalTaxAmount CurCode="SEK">2597.00</TotalTaxAmount>
+									</TaxSummary>
+									<TotalAmount CurCode="SEK">7602.00</TotalAmount>
+								</Price>
+								<RBD>
+									<RBD_Code>H,H</RBD_Code>
+								</RBD>
+							</FareComponent>
+							<FareComponent>
+								<CancelRestrictions>
+									<Fee>
+										<Amount CurCode="SEK">0</Amount>
+									</Fee>
+								</CancelRestrictions>
+								<ChangeRestrictions>
+									<Fee>
+										<Amount CurCode="SEK">0</Amount>
+									</Fee>
+								</ChangeRestrictions>
+								<FareRule>
+									<Remark>
+										<RemarkText>{SeatAvailability=9}</RemarkText>
+									</Remark>
+								</FareRule>
+								<PaxSegmentRefID>SEG_32</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG_33</PaxSegmentRefID>
+								<Price>
+									<EquivAmount CurCode="SEK">4877.00</EquivAmount>
+									<TaxSummary>
+										<TotalTaxAmount CurCode="SEK">1562.00</TotalTaxAmount>
+									</TaxSummary>
+									<TotalAmount CurCode="SEK">6439.00</TotalAmount>
+								</Price>
+								<RBD>
+									<RBD_Code>H,H</RBD_Code>
+								</RBD>
+							</FareComponent>
+							<PaxRefID>PAX_1</PaxRefID>
+							<PaxRefID>PAX_2</PaxRefID>
+							<Price>
+								<EquivAmount CurCode="SEK">9882.00</EquivAmount>
+								<TaxSummary>
+									<TotalTaxAmount CurCode="SEK">4159.00</TotalTaxAmount>
+								</TaxSummary>
+								<TotalAmount CurCode="SEK">14041.00</TotalAmount>
+							</Price>
+						</FareDetail>
+						<MandatoryInd>true</MandatoryInd>
+						<OfferItemID>FFD1F67667203401EB9ABCAEF9BE19A9C-R0B0F2B1F6-1</OfferItemID>
+						<Price>
+							<EquivAmount CurCode="SEK">19764.00</EquivAmount>
+							<TaxSummary>
+								<TotalTaxAmount CurCode="SEK">8318.00</TotalTaxAmount>
+							</TaxSummary>
+							<TotalAmount CurCode="SEK">28082.00</TotalAmount>
+						</Price>
+						<Service>
+							<OfferServiceAssociation>
+								<PaxJourneyRef>
+									<PaxJourneyRefID>PJ_1_F_6</PaxJourneyRefID>
+									<PaxJourneyRefID>PJ_0_F_2</PaxJourneyRefID>
+								</PaxJourneyRef>
+							</OfferServiceAssociation>
+							<PaxRefID>PAX_2</PaxRefID>
+							<PaxRefID>PAX_1</PaxRefID>
+							<ServiceID>SVC_1</ServiceID>
+						</Service>
+						<Service>
+							<OfferServiceAssociation>
+								<ServiceDefinitionRef>
+									<OfferFlightAssociations>
+										<PaxJourneyRef>
+											<PaxJourneyRefID>PJ_1_F_6</PaxJourneyRefID>
+											<PaxJourneyRefID>PJ_0_F_2</PaxJourneyRefID>
+										</PaxJourneyRef>
+									</OfferFlightAssociations>
+									<ServiceDefinitionRefID>SRV1</ServiceDefinitionRefID>
+								</ServiceDefinitionRef>
+							</OfferServiceAssociation>
+							<PaxRefID>PAX_2</PaxRefID>
+							<PaxRefID>PAX_1</PaxRefID>
+							<ServiceID>SVC_3</ServiceID>
+						</Service>
+						<Service>
+							<OfferServiceAssociation>
+								<ServiceDefinitionRef>
+									<OfferFlightAssociations>
+										<PaxJourneyRef>
+											<PaxJourneyRefID>PJ_1_F_6</PaxJourneyRefID>
+											<PaxJourneyRefID>PJ_0_F_2</PaxJourneyRefID>
+										</PaxJourneyRef>
+									</OfferFlightAssociations>
+									<ServiceDefinitionRefID>SRV2</ServiceDefinitionRefID>
+								</ServiceDefinitionRef>
+							</OfferServiceAssociation>
+							<PaxRefID>PAX_2</PaxRefID>
+							<PaxRefID>PAX_1</PaxRefID>
+							<ServiceID>SVC_4</ServiceID>
+						</Service>
+						<Service>
+							<OfferServiceAssociation>
+								<ServiceDefinitionRef>
+									<OfferFlightAssociations>
+										<PaxJourneyRef>
+											<PaxJourneyRefID>PJ_1_F_6</PaxJourneyRefID>
+											<PaxJourneyRefID>PJ_0_F_2</PaxJourneyRefID>
+										</PaxJourneyRef>
+									</OfferFlightAssociations>
+									<ServiceDefinitionRefID>SRV4</ServiceDefinitionRefID>
+								</ServiceDefinitionRef>
+							</OfferServiceAssociation>
+							<PaxRefID>PAX_2</PaxRefID>
+							<PaxRefID>PAX_1</PaxRefID>
+							<ServiceID>SVC_5</ServiceID>
+						</Service>
+						<Service>
+							<OfferServiceAssociation>
+								<ServiceDefinitionRef>
+									<OfferFlightAssociations>
+										<PaxJourneyRef>
+											<PaxJourneyRefID>PJ_1_F_6</PaxJourneyRefID>
+											<PaxJourneyRefID>PJ_0_F_2</PaxJourneyRefID>
+										</PaxJourneyRef>
+									</OfferFlightAssociations>
+									<ServiceDefinitionRefID>SRV5</ServiceDefinitionRefID>
+								</ServiceDefinitionRef>
+							</OfferServiceAssociation>
+							<PaxRefID>PAX_2</PaxRefID>
+							<PaxRefID>PAX_1</PaxRefID>
+							<ServiceID>SVC_6</ServiceID>
+						</Service>
+						<Service>
+							<OfferServiceAssociation>
+								<ServiceDefinitionRef>
+									<OfferFlightAssociations>
+										<PaxJourneyRef>
+											<PaxJourneyRefID>PJ_1_F_6</PaxJourneyRefID>
+											<PaxJourneyRefID>PJ_0_F_2</PaxJourneyRefID>
+										</PaxJourneyRef>
+									</OfferFlightAssociations>
+									<ServiceDefinitionRefID>SRV7</ServiceDefinitionRefID>
+								</ServiceDefinitionRef>
+							</OfferServiceAssociation>
+							<PaxRefID>PAX_2</PaxRefID>
+							<PaxRefID>PAX_1</PaxRefID>
+							<ServiceID>SVC_7</ServiceID>
+						</Service>
+					</OfferItem>
+					<OwnerCode>P2</OwnerCode>
+					<PenaltyRefID>PN_2</PenaltyRefID>
+					<PenaltyRefID>PN_1</PenaltyRefID>
+					<PTC_OfferParameters>
+						<PaxRefID>PAX_1</PaxRefID>
+						<PaxRefID>PAX_2</PaxRefID>
+						<PTC_PricedCode>ADT</PTC_PricedCode>
+						<PTC_RequestedCode>ADT</PTC_RequestedCode>
+					</PTC_OfferParameters>
+				</Offer>
+			</CarrierOffers>
+		</OffersGroup>
+	</ns2:Response>
+	<ns2:DistributionChain xmlns:ns0="http://www.iata.org/IATA/2015/EASD/00/IATA_OffersAndOrdersCommonTypes" xmlns:ns3="http://www.w3.org/2000/09/xmldsig#">
+		<DistributionChainLink>
+			<Ordinal>1</Ordinal>
+			<OrgRole>Seller</OrgRole>
+			<ParticipatingOrg>
+				<Name>RESECENTRUMGRUPPEN AB</Name>
+				<OrgID>259661651</OrgID>
+			</ParticipatingOrg>
+			<SalesBranch>
+				<SalesBranchID>9JQ</SalesBranchID>
+			</SalesBranch>
+		</DistributionChainLink>
+		<DistributionChainLink>
+			<Ordinal>2</Ordinal>
+			<OrgRole>Carrier</OrgRole>
+			<ParticipatingOrg>
+				<Name>Turkish Airlines</Name>
+				<OrgID>P2</OrgID>
+			</ParticipatingOrg>
+		</DistributionChainLink>
+	</ns2:DistributionChain>
+	<ns2:PayloadAttributes xmlns:ns0="http://www.iata.org/IATA/2015/EASD/00/IATA_OffersAndOrdersCommonTypes" xmlns:ns3="http://www.w3.org/2000/09/xmldsig#">
+		<CorrelationID>edfb5987-ee08-4d8a-a3f4-5b44209c8d40</CorrelationID>
+		<PrimaryLangID>EN</PrimaryLangID>
+		<TrxID>827149b3-8dd4-4a34-83a6-d527da99</TrxID>
+		<VersionNumber>21.36</VersionNumber>
+	</ns2:PayloadAttributes>
+</ns2:IATA_AirShoppingRS>

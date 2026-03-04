@@ -1,0 +1,14 @@
+﻿[
+  {
+    PaxId: PAX_1,
+    Ptc: CHD
+  },
+  {
+    PaxId: PAX_2,
+    Ptc: CHD
+  },
+  {
+    PaxId: PAX_3,
+    Ptc: CHD
+  }
+]

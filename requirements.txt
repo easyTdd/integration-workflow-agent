@@ -1,0 +1,8 @@
+langchain_openai
+python-dotenv
+mysql-connector-python
+langgraph
+langchain
+streamlit
+langchain-mcp-adapters
+colorama

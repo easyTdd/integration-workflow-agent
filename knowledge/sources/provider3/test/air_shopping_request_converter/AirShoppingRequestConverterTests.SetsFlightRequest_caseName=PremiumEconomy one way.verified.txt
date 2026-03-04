@@ -1,0 +1,21 @@
+﻿{
+  FlightRequestOriginDestinationsCriteria: [
+    {
+      CabinType: [
+        {
+          CabinTypeCode: 4,
+          PrefLevel: {
+            PrefLevelCode: Preferred
+          }
+        }
+      ],
+      DestArrivalCriteria: {
+        IataLocationCode: LON
+      },
+      OriginDepCriteria: {
+        Date: 2025-05-15,
+        IataLocationCode: STO
+      }
+    }
+  ]
+}

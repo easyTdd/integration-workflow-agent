@@ -1,0 +1,1142 @@
+<ns4:IATA_AirShoppingRS xmlns="http://www.iata.org/IATA/2015/EASD/00/IATA_OffersAndOrdersCommonTypes" xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://www.iata.org/IATA/2015/EASD/00/AMA_AugmentationPoint" xmlns:ns4="http://www.iata.org/IATA/2015/EASD/00/IATA_OffersAndOrdersMessage">
+	<ns4:Response>
+		<DataLists>
+			<BaggageAllowanceList>
+				<BaggageAllowance>
+					<ApplicablePartyText>Traveler</ApplicablePartyText>
+					<BaggageAllowanceID>FBA1</BaggageAllowanceID>
+					<PieceAllowance>
+						<TotalQty>0</TotalQty>
+					</PieceAllowance>
+					<TypeCode>Checked</TypeCode>
+				</BaggageAllowance>
+				<BaggageAllowance>
+					<ApplicablePartyText>Traveler</ApplicablePartyText>
+					<BaggageAllowanceID>FBA2</BaggageAllowanceID>
+					<PieceAllowance>
+						<TotalQty>1</TotalQty>
+					</PieceAllowance>
+					<TypeCode>Checked</TypeCode>
+				</BaggageAllowance>
+				<BaggageAllowance>
+					<ApplicablePartyText>Traveler</ApplicablePartyText>
+					<BaggageAllowanceID>FBA3</BaggageAllowanceID>
+					<PieceAllowance>
+						<TotalQty>2</TotalQty>
+					</PieceAllowance>
+					<TypeCode>Checked</TypeCode>
+				</BaggageAllowance>
+			</BaggageAllowanceList>
+			<DatedMarketingSegmentList>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-07T12:45:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>LJU</IATA_LocationCode>
+					</Arrival>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<DatedMarketingSegmentId>DMS1</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>DOS1</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-07T11:10:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Dep>
+					<MarketingCarrierFlightNumberText>615</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-11T08:45:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>OSL</IATA_LocationCode>
+					</Arrival>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<DatedMarketingSegmentId>DMS2</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>DOS2</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-11T07:10:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>GDN</IATA_LocationCode>
+					</Dep>
+					<MarketingCarrierFlightNumberText>2305</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-10T20:50:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>GDN</IATA_LocationCode>
+					</Arrival>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<DatedMarketingSegmentId>DMS3</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>DOS3</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-10T19:55:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Dep>
+					<MarketingCarrierFlightNumberText>3825</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-06T16:20:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>LJU</IATA_LocationCode>
+					</Arrival>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<DatedMarketingSegmentId>DMS4</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>DOS4</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-06T14:40:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Dep>
+					<MarketingCarrierFlightNumberText>617</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-10T18:55:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>OSL</IATA_LocationCode>
+					</Arrival>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<DatedMarketingSegmentId>DMS5</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>DOS5</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-10T16:50:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Dep>
+					<MarketingCarrierFlightNumberText>483</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-06T21:40:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Arrival>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<DatedMarketingSegmentId>DMS6</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>DOS6</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-06T19:45:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>OSL</IATA_LocationCode>
+					</Dep>
+					<MarketingCarrierFlightNumberText>484</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-11T09:55:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>OSL</IATA_LocationCode>
+					</Arrival>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<DatedMarketingSegmentId>DMS7</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>DOS7</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-11T07:55:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Dep>
+					<MarketingCarrierFlightNumberText>481</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-06T12:45:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Arrival>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<DatedMarketingSegmentId>DMS8</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>DOS8</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-06T10:45:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>OSL</IATA_LocationCode>
+					</Dep>
+					<MarketingCarrierFlightNumberText>482</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-10T15:05:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Arrival>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<DatedMarketingSegmentId>DMS9</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>DOS9</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-10T13:30:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>LJU</IATA_LocationCode>
+					</Dep>
+					<MarketingCarrierFlightNumberText>616</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-10T23:50:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>GDN</IATA_LocationCode>
+					</Arrival>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<DatedMarketingSegmentId>DMS10</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>DOS10</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-10T22:55:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Dep>
+					<MarketingCarrierFlightNumberText>3827</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+				<DatedMarketingSegment>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-10T17:45:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>GDN</IATA_LocationCode>
+					</Arrival>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<DatedMarketingSegmentId>DMS11</DatedMarketingSegmentId>
+					<DatedOperatingSegmentRefId>DOS11</DatedOperatingSegmentRefId>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-10T16:45:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Dep>
+					<MarketingCarrierFlightNumberText>3815</MarketingCarrierFlightNumberText>
+				</DatedMarketingSegment>
+			</DatedMarketingSegmentList>
+			<DatedOperatingLegList>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-07T12:45:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>LJU</IATA_LocationCode>
+					</Arrival>
+					<DatedOperatingLegID>LEG1</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-07T11:10:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>E75</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-11T08:45:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>OSL</IATA_LocationCode>
+					</Arrival>
+					<DatedOperatingLegID>LEG2</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-11T07:10:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>GDN</IATA_LocationCode>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>7M8</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-10T20:50:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>GDN</IATA_LocationCode>
+					</Arrival>
+					<DatedOperatingLegID>LEG3</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-10T19:55:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>E75</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-06T16:20:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>LJU</IATA_LocationCode>
+					</Arrival>
+					<DatedOperatingLegID>LEG4</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-06T14:40:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>E95</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-10T18:55:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>OSL</IATA_LocationCode>
+					</Arrival>
+					<DatedOperatingLegID>LEG5</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-10T16:50:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>7M8</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-06T21:40:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Arrival>
+					<DatedOperatingLegID>LEG6</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-06T19:45:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>OSL</IATA_LocationCode>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>7M8</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-11T09:55:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>OSL</IATA_LocationCode>
+					</Arrival>
+					<DatedOperatingLegID>LEG7</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-11T07:55:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>7M8</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-06T12:45:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Arrival>
+					<DatedOperatingLegID>LEG8</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-06T10:45:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>OSL</IATA_LocationCode>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>7M8</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-10T15:05:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Arrival>
+					<DatedOperatingLegID>LEG9</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-10T13:30:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>LJU</IATA_LocationCode>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>E75</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-10T23:50:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>GDN</IATA_LocationCode>
+					</Arrival>
+					<DatedOperatingLegID>LEG10</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-10T22:55:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>295</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+				<DatedOperatingLeg>
+					<Arrival>
+						<AircraftScheduledDateTime>2026-09-10T17:45:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>GDN</IATA_LocationCode>
+					</Arrival>
+					<DatedOperatingLegID>LEG11</DatedOperatingLegID>
+					<Dep>
+						<AircraftScheduledDateTime>2026-09-10T16:45:00.000</AircraftScheduledDateTime>
+						<IATA_LocationCode>WAW</IATA_LocationCode>
+					</Dep>
+					<IATA_AircraftType>
+						<IATA_AircraftTypeCode>E75</IATA_AircraftTypeCode>
+					</IATA_AircraftType>
+				</DatedOperatingLeg>
+			</DatedOperatingLegList>
+			<DatedOperatingSegmentList>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<CarrierName>LOT POLISH AIRLINES</CarrierName>
+					<DatedOperatingLegRefID>LEG1</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>DOS1</DatedOperatingSegmentId>
+					<Duration>PT1H35M</Duration>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<CarrierName>LOT POLISH AIRLINES</CarrierName>
+					<DatedOperatingLegRefID>LEG2</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>DOS2</DatedOperatingSegmentId>
+					<Duration>PT1H35M</Duration>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<CarrierName>LOT POLISH AIRLINES</CarrierName>
+					<DatedOperatingLegRefID>LEG3</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>DOS3</DatedOperatingSegmentId>
+					<Duration>PT0H55M</Duration>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<CarrierName>LOT POLISH AIRLINES</CarrierName>
+					<DatedOperatingLegRefID>LEG4</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>DOS4</DatedOperatingSegmentId>
+					<Duration>PT1H40M</Duration>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<CarrierName>LOT POLISH AIRLINES</CarrierName>
+					<DatedOperatingLegRefID>LEG5</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>DOS5</DatedOperatingSegmentId>
+					<Duration>PT2H5M</Duration>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<CarrierName>LOT POLISH AIRLINES</CarrierName>
+					<DatedOperatingLegRefID>LEG6</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>DOS6</DatedOperatingSegmentId>
+					<Duration>PT1H55M</Duration>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<CarrierName>LOT POLISH AIRLINES</CarrierName>
+					<DatedOperatingLegRefID>LEG7</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>DOS7</DatedOperatingSegmentId>
+					<Duration>PT2H0M</Duration>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<CarrierName>LOT POLISH AIRLINES</CarrierName>
+					<DatedOperatingLegRefID>LEG8</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>DOS8</DatedOperatingSegmentId>
+					<Duration>PT2H0M</Duration>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<CarrierName>LOT POLISH AIRLINES</CarrierName>
+					<DatedOperatingLegRefID>LEG9</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>DOS9</DatedOperatingSegmentId>
+					<Duration>PT1H35M</Duration>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<CarrierName>LOT POLISH AIRLINES</CarrierName>
+					<DatedOperatingLegRefID>LEG10</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>DOS10</DatedOperatingSegmentId>
+					<Duration>PT0H55M</Duration>
+				</DatedOperatingSegment>
+				<DatedOperatingSegment>
+					<CarrierDesigCode>P3</CarrierDesigCode>
+					<CarrierName>LOT POLISH AIRLINES</CarrierName>
+					<DatedOperatingLegRefID>LEG11</DatedOperatingLegRefID>
+					<DatedOperatingSegmentId>DOS11</DatedOperatingSegmentId>
+					<Duration>PT1H0M</Duration>
+				</DatedOperatingSegment>
+			</DatedOperatingSegmentList>
+			<OriginDestList>
+				<OriginDest>
+					<DestCode>OSL</DestCode>
+					<OriginCode>LJU</OriginCode>
+					<OriginDestID>OND1</OriginDestID>
+					<PaxJourneyRefID>FLT7</PaxJourneyRefID>
+					<PaxJourneyRefID>FLT5</PaxJourneyRefID>
+					<PaxJourneyRefID>FLT3</PaxJourneyRefID>
+					<PaxJourneyRefID>FLT6</PaxJourneyRefID>
+					<PaxJourneyRefID>FLT2</PaxJourneyRefID>
+				</OriginDest>
+				<OriginDest>
+					<DestCode>LJU</DestCode>
+					<OriginCode>OSL</OriginCode>
+					<OriginDestID>OND2</OriginDestID>
+					<PaxJourneyRefID>FLT1</PaxJourneyRefID>
+					<PaxJourneyRefID>FLT4</PaxJourneyRefID>
+				</OriginDest>
+			</OriginDestList>
+			<PaxJourneyList>
+				<PaxJourney>
+					<Duration>PT19H15M</Duration>
+					<PaxJourneyID>FLT7</PaxJourneyID>
+					<PaxSegmentRefID>SEG21</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG27</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG25</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT19H15M</Duration>
+					<PaxJourneyID>FLT5</PaxJourneyID>
+					<PaxSegmentRefID>SEG21</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG24</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG25</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT5H35M</Duration>
+					<PaxJourneyID>FLT1</PaxJourneyID>
+					<PaxSegmentRefID>SEG3</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG4</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT20H25M</Duration>
+					<PaxJourneyID>FLT3</PaxJourneyID>
+					<PaxSegmentRefID>SEG21</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG23</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT17H0M</Duration>
+					<PaxJourneyID>FLT4</PaxJourneyID>
+					<PaxSegmentRefID>SEG5</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG6</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT19H15M</Duration>
+					<PaxJourneyID>FLT6</PaxJourneyID>
+					<PaxSegmentRefID>SEG21</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG26</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG25</PaxSegmentRefID>
+				</PaxJourney>
+				<PaxJourney>
+					<Duration>PT5H25M</Duration>
+					<PaxJourneyID>FLT2</PaxJourneyID>
+					<PaxSegmentRefID>SEG21</PaxSegmentRefID>
+					<PaxSegmentRefID>SEG22</PaxSegmentRefID>
+				</PaxJourney>
+			</PaxJourneyList>
+			<PaxList>
+				<Pax>
+					<PaxID>PAX1</PaxID>
+					<PTC>ADT</PTC>
+				</Pax>
+				<Pax>
+					<PaxID>PAX2</PaxID>
+					<PTC>ADT</PTC>
+				</Pax>
+			</PaxList>
+			<PaxSegmentList>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>DMS1</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG6</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>DMS2</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG25</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>DMS3</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG24</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>DMS4</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG4</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>DMS5</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG22</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>DMS6</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG5</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>DMS7</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG23</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>DMS8</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG3</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>DMS9</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG21</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>DMS10</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG27</PaxSegmentID>
+				</PaxSegment>
+				<PaxSegment>
+					<DatedMarketingSegmentRefId>DMS11</DatedMarketingSegmentRefId>
+					<PaxSegmentID>SEG26</PaxSegmentID>
+				</PaxSegment>
+			</PaxSegmentList>
+			<PriceClassList>
+				<PriceClass>
+					<Code>SAVER</Code>
+					<Desc>
+						<DescText>Cancellation before departure - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Cancellation after departure - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Cancellation for no show at first flight - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Cancellation for no show at subsequent flight - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change before departure - at charge</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change after departure - at charge</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change for no show at first flight - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change for no show at subsquent flight - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Upgrade for frequent flyer program - Yes</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Upgrade based on miles for frequent flyer program - RBD Standard</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Carry-on baggage - permitted - 8 KG</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Checked baggage - at charge</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Seat selection - at charge</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Lounge accsess - at charge</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Priority boarding - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Priority check-in - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Priority security (Fast-Track) - at charge</DescText>
+					</Desc>
+					<Name>Economy Saver</Name>
+					<PriceClassID>SAVER</PriceClassID>
+				</PriceClass>
+				<PriceClass>
+					<Code>FLEX</Code>
+					<Desc>
+						<DescText>Cancellation before departure - at charge</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Cancellation after departure - at charge</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Cancellation for no show at first flight - at charge</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Cancellation for no show at subsequent flight - at charge</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change before departure - permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change after departure - permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change for no show at first flight - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change for no show at subsquent flight - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Upgrade for frequent flyer program - Yes</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Upgrade based on miles for frequent flyer program - RBD Standard +50%</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Carry-on baggage - permitted - 8 KG</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Checked baggage - permitted - 1PC x 23 KG</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Seat selection - permitted standard and preffered zone; other zones at charge</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Lounge accsess - at charge</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Priority boarding - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Priority check-in - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Priority security (Fast-Track) - at charge</DescText>
+					</Desc>
+					<Name>Economy Flex</Name>
+					<PriceClassID>FLEX</PriceClassID>
+				</PriceClass>
+				<PriceClass>
+					<Code>STANDARD</Code>
+					<Desc>
+						<DescText>Cancellation before departure - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Cancellation after departure - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Cancellation for no show at first flight - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Cancellation for no show at subsequent flight - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change before departure - at charge</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change after departure - at charge</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change for no show at first flight - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change for no show at subsquent flight - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Upgrade for frequent flyer program - Yes</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Upgrade based on miles for frequent flyer program - RBD Standard</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Carry-on baggage - permitted - 8 KG</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Checked baggage - permitted - 1PC x 23 KG</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Seat selection - permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Lounge accsess - at charge</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Priority boarding - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Priority check-in - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Priority security (Fast-Track) - at charge</DescText>
+					</Desc>
+					<Name>Economy Standard</Name>
+					<PriceClassID>STANDARD</PriceClassID>
+				</PriceClass>
+				<PriceClass>
+					<Code>BIZSTD</Code>
+					<Desc>
+						<DescText>Cancellation before departure - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Cancellation after departure - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Cancellation for no show at first flight - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Cancellation for no show at subsequent flight - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change before departure - permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change after departure - permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change for no show at first flight - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Change for no show at subsquent flight - not permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Upgrade for frequent flyer program - Yes</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Upgrade based on miles for frequent flyer program - RBD Standard</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Carry-on baggage - permitted - 2 PC x 9 KG</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Checked baggage - permitted - 2 PC x 32 KG</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Seat selection - permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Lounge accsess - permitted; additional restrictions may apply</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Priority boarding - permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Priority check-in - permitted</DescText>
+					</Desc>
+					<Desc>
+						<DescText>Priority security (Fast-Track) - permitted; additional restrictions may apply</DescText>
+					</Desc>
+					<Name>Business Semi Flex</Name>
+					<PriceClassID>BIZSTD</PriceClassID>
+				</PriceClass>
+			</PriceClassList>
+		</DataLists>
+		<OffersGroup>
+			<CarrierOffers>
+				<CarrierOffersSummary>
+					<MatchedOfferQty>22</MatchedOfferQty>
+				</CarrierOffersSummary>
+				<Offer>
+					<BaggageAssociations>
+						<BaggageAllowanceRefID>FBA1</BaggageAllowanceRefID>
+						<OfferFlightAssociations>
+							<PaxSegmentReferences>
+								<PaxSegmentRefID>SEG3</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG4</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG21</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG22</PaxSegmentRefID>
+							</PaxSegmentReferences>
+						</OfferFlightAssociations>
+						<PaxRefID>PAX1</PaxRefID>
+						<PaxRefID>PAX2</PaxRefID>
+					</BaggageAssociations>
+					<JourneyOverview>
+						<JourneyPriceClass>
+							<PaxJourneyRefID>FLT1</PaxJourneyRefID>
+						</JourneyPriceClass>
+						<JourneyPriceClass>
+							<PaxJourneyRefID>FLT2</PaxJourneyRefID>
+						</JourneyPriceClass>
+						<PriceClassRefID>SAVER</PriceClassRefID>
+					</JourneyOverview>
+					<OfferExpirationTimeLimitDateTime>2026-01-30T22:56:40.417904044Z</OfferExpirationTimeLimitDateTime>
+					<OfferID>1I0LOZ_GZV7PV8NHJXTA29T9GZNBCASR1ST</OfferID>
+					<OfferItem>
+						<CancelRestrictions>
+							<AllowedModificationInd>false</AllowedModificationInd>
+							<DescText>Refund of Ticket before departure not allowed</DescText>
+							<JourneyStageCode>Prior To Departure</JourneyStageCode>
+						</CancelRestrictions>
+						<ChangeRestrictions>
+							<AllowedModificationInd>false</AllowedModificationInd>
+							<ChangeTypeCode>Flight</ChangeTypeCode>
+							<DescText>Revalidation of Ticket before departure is not allowed</DescText>
+							<JourneyStageCode>Prior To Departure</JourneyStageCode>
+						</ChangeRestrictions>
+						<ChangeRestrictions>
+							<AllowedModificationInd>true</AllowedModificationInd>
+							<ChangeTypeCode>Flight</ChangeTypeCode>
+							<DescText>Reissue of Ticket before departure allowed</DescText>
+							<Fee>
+								<Amount CurCode="SEK">1057</Amount>
+								<DescText>Reissue/Refund maximum penalty amount for the ticket before departure</DescText>
+								<MaximumAmount CurCode="SEK">1057</MaximumAmount>
+							</Fee>
+							<JourneyStageCode>Prior To Departure</JourneyStageCode>
+						</ChangeRestrictions>
+						<FareDetail>
+							<FareComponent>
+								<CabinType>
+									<CabinTypeCode>5</CabinTypeCode>
+									<CabinTypeName>ECO</CabinTypeName>
+								</CabinType>
+								<FareBasisCode>USAVG14</FareBasisCode>
+								<NegotiatedCode>70J</NegotiatedCode>
+								<PaxSegmentRefID>SEG3</PaxSegmentRefID>
+								<PriceClassRefID>SAVER</PriceClassRefID>
+								<RBD>
+									<RBD_Code>U</RBD_Code>
+								</RBD>
+							</FareComponent>
+							<FareComponent>
+								<CabinType>
+									<CabinTypeCode>5</CabinTypeCode>
+									<CabinTypeName>ECO</CabinTypeName>
+								</CabinType>
+								<FareBasisCode>USAVG14</FareBasisCode>
+								<NegotiatedCode>70J</NegotiatedCode>
+								<PaxSegmentRefID>SEG4</PaxSegmentRefID>
+								<PriceClassRefID>SAVER</PriceClassRefID>
+								<RBD>
+									<RBD_Code>U</RBD_Code>
+								</RBD>
+							</FareComponent>
+							<FareComponent>
+								<CabinType>
+									<CabinTypeCode>5</CabinTypeCode>
+									<CabinTypeName>ECO</CabinTypeName>
+								</CabinType>
+								<FareBasisCode>VSAVI5</FareBasisCode>
+								<NegotiatedCode>70J</NegotiatedCode>
+								<PaxSegmentRefID>SEG21</PaxSegmentRefID>
+								<PriceClassRefID>SAVER</PriceClassRefID>
+								<RBD>
+									<RBD_Code>V</RBD_Code>
+								</RBD>
+							</FareComponent>
+							<FareComponent>
+								<CabinType>
+									<CabinTypeCode>5</CabinTypeCode>
+									<CabinTypeName>ECO</CabinTypeName>
+								</CabinType>
+								<FareBasisCode>VSAVI5</FareBasisCode>
+								<NegotiatedCode>70J</NegotiatedCode>
+								<PaxSegmentRefID>SEG22</PaxSegmentRefID>
+								<PriceClassRefID>SAVER</PriceClassRefID>
+								<RBD>
+									<RBD_Code>V</RBD_Code>
+								</RBD>
+							</FareComponent>
+							<PaxRefID>PAX1</PaxRefID>
+							<PaxRefID>PAX2</PaxRefID>
+							<Price>
+								<BaseAmount CurCode="SEK">1471</BaseAmount>
+								<TaxSummary>
+									<Tax>
+										<AddlTaxCode>AC</AddlTaxCode>
+										<Amount CurCode="SEK">636</Amount>
+										<TaxCode>YQ</TaxCode>
+									</Tax>
+									<Tax>
+										<AddlTaxCode>AD</AddlTaxCode>
+										<Amount CurCode="SEK">84</Amount>
+										<TaxCode>YQ</TaxCode>
+									</Tax>
+									<Tax>
+										<AddlTaxCode>AP</AddlTaxCode>
+										<Amount CurCode="SEK">56</Amount>
+										<TaxCode>G2</TaxCode>
+									</Tax>
+									<Tax>
+										<AddlTaxCode>AE</AddlTaxCode>
+										<Amount CurCode="SEK">160</Amount>
+										<TaxCode>ZN</TaxCode>
+									</Tax>
+									<Tax>
+										<AddlTaxCode>AD</AddlTaxCode>
+										<Amount CurCode="SEK">8</Amount>
+										<TaxCode>ND</TaxCode>
+									</Tax>
+									<Tax>
+										<AddlTaxCode>AE</AddlTaxCode>
+										<Amount CurCode="SEK">440</Amount>
+										<TaxCode>XW</TaxCode>
+									</Tax>
+									<Tax>
+										<AddlTaxCode>SE</AddlTaxCode>
+										<Amount CurCode="SEK">81</Amount>
+										<TaxCode>JJ</TaxCode>
+									</Tax>
+									<Tax>
+										<AddlTaxCode>AE</AddlTaxCode>
+										<Amount CurCode="SEK">205</Amount>
+										<TaxCode>SI</TaxCode>
+									</Tax>
+									<TotalTaxAmount CurCode="SEK">1670</TotalTaxAmount>
+								</TaxSummary>
+								<TotalAmount CurCode="SEK">3141</TotalAmount>
+							</Price>
+						</FareDetail>
+						<MandatoryInd>true</MandatoryInd>
+						<OfferItemID>1I0LOZ_GZV7PV8NHJXTA29T9GZNBCASR1ST-1</OfferItemID>
+						<Price>
+							<BaseAmount CurCode="SEK">2942</BaseAmount>
+							<TaxSummary>
+								<TotalTaxAmount CurCode="SEK">3340</TotalTaxAmount>
+							</TaxSummary>
+							<TotalAmount CurCode="SEK">6282</TotalAmount>
+						</Price>
+						<Service>
+							<OfferServiceAssociation>
+								<PaxJourneyRef>
+									<PaxJourneyRefID>FLT1</PaxJourneyRefID>
+									<PaxJourneyRefID>FLT2</PaxJourneyRefID>
+								</PaxJourneyRef>
+							</OfferServiceAssociation>
+							<PaxRefID>PAX1</PaxRefID>
+							<PaxRefID>PAX2</PaxRefID>
+							<ServiceID>SER1</ServiceID>
+						</Service>
+					</OfferItem>
+					<OwnerCode>P3</OwnerCode>
+					<PTC_OfferParameters>
+						<PaxRefID>PAX1</PaxRefID>
+						<PaxRefID>PAX2</PaxRefID>
+						<PTC_PricedCode>ADT</PTC_PricedCode>
+						<PTC_RequestedCode>ADT</PTC_RequestedCode>
+					</PTC_OfferParameters>
+				</Offer>
+				<Offer>
+					<BaggageAssociations>
+						<BaggageAllowanceRefID>FBA1</BaggageAllowanceRefID>
+						<OfferFlightAssociations>
+							<PaxSegmentReferences>
+								<PaxSegmentRefID>SEG3</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG4</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG21</PaxSegmentRefID>
+								<PaxSegmentRefID>SEG23</PaxSegmentRefID>
+							</PaxSegmentReferences>
+						</OfferFlightAssociations>
+						<PaxRefID>PAX1</PaxRefID>
+						<PaxRefID>PAX2</PaxRefID>
+					</BaggageAssociations>
+					<JourneyOverview>
+						<JourneyPriceClass>
+							<PaxJourneyRefID>FLT1</PaxJourneyRefID>
+						</JourneyPriceClass>
+						<JourneyPriceClass>
+							<PaxJourneyRefID>FLT3</PaxJourneyRefID>
+						</JourneyPriceClass>
+						<PriceClassRefID>SAVER</PriceClassRefID>
+					</JourneyOverview>
+					<OfferExpirationTimeLimitDateTime>2026-01-30T22:56:40.418007056Z</OfferExpirationTimeLimitDateTime>
+					<OfferID>1I0LOZ_DJ48S6WZPG1RVOXQ31VCDJWM32ES</OfferID>
+					<OfferItem>
+						<CancelRestrictions>
+							<AllowedModificationInd>false</AllowedModificationInd>
+							<DescText>Refund of Ticket before departure not allowed</DescText>
+							<JourneyStageCode>Prior To Departure</JourneyStageCode>
+						</CancelRestrictions>
+						<ChangeRestrictions>
+							<AllowedModificationInd>false</AllowedModificationInd>
+							<ChangeTypeCode>Flight</ChangeTypeCode>
+							<DescText>Revalidation of Ticket before departure is not allowed</DescText>
+							<JourneyStageCode>Prior To Departure</JourneyStageCode>
+						</ChangeRestrictions>
+						<ChangeRestrictions>
+							<AllowedModificationInd>true</AllowedModificationInd>
+							<ChangeTypeCode>Flight</ChangeTypeCode>
+							<DescText>Reissue of Ticket before departure allowed</DescText>
+							<Fee>
+								<Amount CurCode="SEK">1057</Amount>
+								<DescText>Reissue/Refund maximum penalty amount for the ticket before departure</DescText>
+								<MaximumAmount CurCode="SEK">1057</MaximumAmount>
+							</Fee>
+							<JourneyStageCode>Prior To Departure</JourneyStageCode>
+						</ChangeRestrictions>
+						<FareDetail>
+							<FareComponent>
+								<CabinType>
+									<CabinTypeCode>5</CabinTypeCode>
+									<CabinTypeName>ECO</CabinTypeName>
+								</CabinType>
+								<FareBasisCode>USAVG14</FareBasisCode>
+								<NegotiatedCode>70J</NegotiatedCode>
+								<PaxSegmentRefID>SEG3</PaxSegmentRefID>
+								<PriceClassRefID>SAVER</PriceClassRefID>
+								<RBD>
+									<RBD_Code>U</RBD_Code>
+								</RBD>
+							</FareComponent>
+							<FareComponent>
+								<CabinType>
+									<CabinTypeCode>5</CabinTypeCode>
+									<CabinTypeName>ECO</CabinTypeName>
+								</CabinType>
+								<FareBasisCode>USAVG14</FareBasisCode>
+								<NegotiatedCode>70J</NegotiatedCode>
+								<PaxSegmentRefID>SEG4</PaxSegmentRefID>
+								<PriceClassRefID>SAVER</PriceClassRefID>
+								<RBD>
+									<RBD_Code>U</RBD_Code>
+								</RBD>
+							</FareComponent>
+							<FareComponent>
+								<CabinType>
+									<CabinTypeCode>5</CabinTypeCode>
+									<CabinTypeName>ECO</CabinTypeName>
+								</CabinType>
+								<FareBasisCode>VSAVI5</FareBasisCode>
+								<NegotiatedCode>70J</NegotiatedCode>
+								<PaxSegmentRefID>SEG21</PaxSegmentRefID>
+								<PriceClassRefID>SAVER</PriceClassRefID>
+								<RBD>
+									<RBD_Code>V</RBD_Code>
+								</RBD>
+							</FareComponent>
+							<FareComponent>
+								<CabinType>
+									<CabinTypeCode>5</CabinTypeCode>
+									<CabinTypeName>ECO</CabinTypeName>
+								</CabinType>
+								<FareBasisCode>VSAVI5</FareBasisCode>
+								<NegotiatedCode>70J</NegotiatedCode>
+								<PaxSegmentRefID>SEG23</PaxSegmentRefID>
+								<PriceClassRefID>SAVER</PriceClassRefID>
+								<RBD>
+									<RBD_Code>V</RBD_Code>
+								</RBD>
+							</FareComponent>
+							<PaxRefID>PAX1</PaxRefID>
+							<PaxRefID>PAX2</PaxRefID>
+							<Price>
+								<BaseAmount CurCode="SEK">1471</BaseAmount>
+								<TaxSummary>
+									<Tax>
+										<AddlTaxCode>AC</AddlTaxCode>
+										<Amount CurCode="SEK">636</Amount>
+										<TaxCode>YQ</TaxCode>
+									</Tax>
+									<Tax>
+										<AddlTaxCode>AD</AddlTaxCode>
+										<Amount CurCode="SEK">84</Amount>
+										<TaxCode>YQ</TaxCode>
+									</Tax>
+									<Tax>
+										<AddlTaxCode>AP</AddlTaxCode>
+										<Amount CurCode="SEK">56</Amount>
+										<TaxCode>G2</TaxCode>
+									</Tax>
+									<Tax>
+										<AddlTaxCode>AE</AddlTaxCode>
+										<Amount CurCode="SEK">160</Amount>
+										<TaxCode>ZN</TaxCode>
+									</Tax>
+									<Tax>
+										<AddlTaxCode>AD</AddlTaxCode>
+										<Amount CurCode="SEK">8</Amount>
+										<TaxCode>ND</TaxCode>
+									</Tax>
+									<Tax>
+										<AddlTaxCode>AE</AddlTaxCode>
+										<Amount CurCode="SEK">440</Amount>
+										<TaxCode>XW</TaxCode>
+									</Tax>
+									<Tax>
+										<AddlTaxCode>SE</AddlTaxCode>
+										<Amount CurCode="SEK">81</Amount>
+										<TaxCode>JJ</TaxCode>
+									</Tax>
+									<Tax>
+										<AddlTaxCode>AE</AddlTaxCode>
+										<Amount CurCode="SEK">205</Amount>
+										<TaxCode>SI</TaxCode>
+									</Tax>
+									<TotalTaxAmount CurCode="SEK">1670</TotalTaxAmount>
+								</TaxSummary>
+								<TotalAmount CurCode="SEK">3141</TotalAmount>
+							</Price>
+						</FareDetail>
+						<MandatoryInd>true</MandatoryInd>
+						<OfferItemID>1I0LOZ_DJ48S6WZPG1RVOXQ31VCDJWM32ES-1</OfferItemID>
+						<Price>
+							<BaseAmount CurCode="SEK">2942</BaseAmount>
+							<TaxSummary>
+								<TotalTaxAmount CurCode="SEK">3340</TotalTaxAmount>
+							</TaxSummary>
+							<TotalAmount CurCode="SEK">6282</TotalAmount>
+						</Price>
+						<Service>
+							<OfferServiceAssociation>
+								<PaxJourneyRef>
+									<PaxJourneyRefID>FLT1</PaxJourneyRefID>
+									<PaxJourneyRefID>FLT3</PaxJourneyRefID>
+								</PaxJourneyRef>
+							</OfferServiceAssociation>
+							<PaxRefID>PAX1</PaxRefID>
+							<PaxRefID>PAX2</PaxRefID>
+							<ServiceID>SER2</ServiceID>
+						</Service>
+					</OfferItem>
+					<OwnerCode>P3</OwnerCode>
+					<PTC_OfferParameters>
+						<PaxRefID>PAX1</PaxRefID>
+						<PaxRefID>PAX2</PaxRefID>
+						<PTC_PricedCode>ADT</PTC_PricedCode>
+						<PTC_RequestedCode>ADT</PTC_RequestedCode>
+					</PTC_OfferParameters>
+				</Offer>
+			</CarrierOffers>
+		</OffersGroup>
+	</ns4:Response>
+	<ns4:PayloadAttributes>
+		<CorrelationID>95W1#W7JY0T71WUG0T65P0YZ60</CorrelationID>
+		<VersionNumber>21.3</VersionNumber>
+	</ns4:PayloadAttributes>
+</ns4:IATA_AirShoppingRS>

@@ -1,0 +1,98 @@
+﻿[
+  {
+    ExternalPricingReference: {
+      OfferId: 1I3LOZ_R0N3KHTA6QN3DPGPTSRDQA4LNP26,
+      OfferItemId: 1I3LOZ_R0N3KHTA6QN3DPGPTSRDQA4LNP26-1,
+      Owner: P3
+    },
+    Price: {
+      CurrencyCode: SEK,
+      Value: 8739.0
+    },
+    CabinTypesPerSegment: [
+      Economy,
+      Economy
+    ],
+    SearchId: b7a9c1e2-3f4a-4b2a-9c1e-2d3f4a4b2a9c
+  },
+  {
+    ExternalPricingReference: {
+      OfferId: 2I3LOZ_R0N3KHTA6QN3DPGPTSRDQA4LNP26,
+      OfferItemId: 2I3LOZ_R0N3KHTA6QN3DPGPTSRDQA4LNP26-1,
+      Owner: P3
+    },
+    Price: {
+      CurrencyCode: SEK,
+      Value: 8739.0
+    },
+    CabinTypesPerSegment: [
+      Economy,
+      Economy
+    ],
+    SearchId: b7a9c1e2-3f4a-4b2a-9c1e-2d3f4a4b2a9c
+  },
+  {
+    ExternalPricingReference: {
+      OfferId: 3I3LOZ_R0N3KHTA6QN3DPGPTSRDQA4LNP26,
+      OfferItemId: 3I3LOZ_R0N3KHTA6QN3DPGPTSRDQA4LNP26-1,
+      Owner: P3
+    },
+    Price: {
+      CurrencyCode: SEK,
+      Value: 10339.0
+    },
+    CabinTypesPerSegment: [
+      Economy,
+      Economy
+    ],
+    SearchId: b7a9c1e2-3f4a-4b2a-9c1e-2d3f4a4b2a9c
+  },
+  {
+    ExternalPricingReference: {
+      OfferId: 4I3LOZ_R0N3KHTA6QN3DPGPTSRDQA4LNP26,
+      OfferItemId: 4I3LOZ_R0N3KHTA6QN3DPGPTSRDQA4LNP26-1,
+      Owner: P3
+    },
+    Price: {
+      CurrencyCode: SEK,
+      Value: 9539.0
+    },
+    CabinTypesPerSegment: [
+      Economy,
+      Economy
+    ],
+    SearchId: b7a9c1e2-3f4a-4b2a-9c1e-2d3f4a4b2a9c
+  },
+  {
+    ExternalPricingReference: {
+      OfferId: 5I3LOZ_R0N3KHTA6QN3DPGPTSRDQA4LNP26,
+      OfferItemId: 5I3LOZ_R0N3KHTA6QN3DPGPTSRDQA4LNP26-1,
+      Owner: P3
+    },
+    Price: {
+      CurrencyCode: SEK,
+      Value: 9539.0
+    },
+    CabinTypesPerSegment: [
+      Economy,
+      Economy
+    ],
+    SearchId: b7a9c1e2-3f4a-4b2a-9c1e-2d3f4a4b2a9c
+  },
+  {
+    ExternalPricingReference: {
+      OfferId: 6I3LOZ_R0N3KHTA6QN3DPGPTSRDQA4LNP26,
+      OfferItemId: 6I3LOZ_R0N3KHTA6QN3DPGPTSRDQA4LNP26-1,
+      Owner: P3
+    },
+    Price: {
+      CurrencyCode: SEK,
+      Value: 10139.0
+    },
+    CabinTypesPerSegment: [
+      Economy,
+      Economy
+    ],
+    SearchId: b7a9c1e2-3f4a-4b2a-9c1e-2d3f4a4b2a9c
+  }
+]

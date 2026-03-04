@@ -1,0 +1,49 @@
+
+all_offers_for_optimization_flow_response_converter:
+  knowledge:
+    implementation_examples:
+      - specifics: "offer item per passenger item"
+        ndc_version: "18.2"
+        code_file: "implementation_examples/provider1/AllOffersForOptimizationFlowResponseConverter.cs"
+        round_trip_response: "implementation_examples/provider1/air_shopping_round_trip_response.xml"
+        one_way_response: "implementation_examples/provider1/air_shopping_one_way_response.xml"
+      - specifics: "one offer item for all passenger types and journeys"
+        ndc_version: "21.3"
+        code_file: "implementation_examples/provider2/AllOffersForOptimizationFlowResponseConverter.cs"
+        round_trip_response: "implementation_examples/provider2/air_shopping_round_trip_response.xml"
+        one_way_response: "implementation_examples/provider2/air_shopping_one_way_response.xml"
+all_offers_for_optimization_flow:
+  knowledge:
+    implementation_examples:
+      - ndc_version: "18.2"
+        flow_code_file: "implementation_examples/provider1/AllOffersForOptimizationFlow.cs"
+        request_converter_code_file: "implementation_examples/provider1/AirShoppingRequestConverter.cs"
+        round_trip_request: "implementation_examples/provider1/air_shopping_round_trip_request.xml"
+        one_way_request: "implementation_examples/provider1/air_shopping_one_way_request.xml"
+      - ndc_version: "21.3"
+        flow_code_file: "implementation_examples/provider2/AllOffersForOptimizationFlow.cs"
+        request_converter_code_file: "implementation_examples/provider2/ShopRequestConverter.cs"
+        round_trip_request: "implementation_examples/provider2/air_shopping_round_trip_request.xml"
+        one_way_request: "implementation_examples/provider2/air_shopping_one_way_request.xml"
+all_offers_for_optimization_parameter_converter:
+  knowledge:
+    implementation_examples:
+      - specifics: regular baggage only optimization
+        code_file: "implementation_examples/provider1/AllOffersForOptimizationParameterConverter.cs"
+      - specifics: baggage and youth optimization
+        code_file: "implementation_examples/provider2/AllOffersForOptimizationParameterConverter.cs"
+itinerary_offer_container_converter:
+  knowledge:
+    implementation_examples:
+      - code_file: "implementation_examples/provider1/ItineraryOfferContainerConverter.cs"
+      - code_file: "implementation_examples/provider2/ItineraryOfferContainerConverter.cs"
+offer_details_for_optimization_flow:
+  knowledge:
+    offer_details_for_optimization_flow_test_template: "knowledge/templates/OfferDetailsForOptimizationFlowTests.cs"
+    implementation_examples:
+      - flow_code_file: "implementation_examples/provider1/OfferDetailsForOptimizationFlow.cs"
+        flow_test_code_file: "implementation_examples/provider1/OfferDetailsForOptimizationFlowTests.cs"
+        offer_price_request_raw_code_file: "implementation_examples/provider1/OfferPriceRequestRaw.cs"
+      - flow_code_file: "implementation_examples/provider2/OfferDetailsForOptimizationFlow.cs"
+        offer_price_request_raw_code_file: "implementation_examples/provider2/OfferPriceRequestRaw.cs"
+        flow_test_code_file: "implementation_examples/provider2/OfferDetailsForOptimizationFlowTests.cs"
